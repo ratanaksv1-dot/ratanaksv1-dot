@@ -2,6 +2,7 @@
 ## About me
  *A freshman years Computer Science student at CADT.*
 *What I learned*
+
 -*Information Literacy Essentials*:
 Understanding information contexts and finding reliable evidence.
 Developing effective research strategies.
