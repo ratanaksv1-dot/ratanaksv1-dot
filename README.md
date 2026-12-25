@@ -27,7 +27,7 @@ Addressing bias, privacy, transparency, and accountability.
 Understanding responsible AI principles.
 Exploring policies, governance, and safe AI use.
 
-## Tool I used
+## Tool I used:
 - Zotero: save and site the sources.
 - Chartgpt & Gemini: for generated.
 - Google scolar: to find the real research paper.
